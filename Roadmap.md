@@ -14,10 +14,12 @@ The main goal of the project is to get the new repo rendering both a PDF version
 
 ## Workflow
 The way I see the job is as follows:
+
 1. Go through all the repos and sort out what is what and get organized.
 2. Get a workflow where [gulp-htmlbook](https://github.com/oreillymedia/gulp-htmlbook) renders 1 and 2 above (single PDF with [princeXML](http://www.princexml.com/) + multiple HTML files for [natureofcode.com/book](http://natureofcode.com/book/))
 3. Re-integrate CSS themes.
 4. Deal with code comment formatting and placement.  (This was done before with [Rocco](https://github.com/rtomayko/rocco), likely need a new solution.)
 5. Deal with math formulas (this is minor)
 6. Deal with getting HTML to show canvas with p5.js rather than image
+
 There may be other, more preferable tools / methodology, I'm open to anything.
