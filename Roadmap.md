@@ -4,7 +4,7 @@ The book was written in ASCIIDOC format.  [All of the files are housed in this r
 
 ## Current state
 
-This very repo has the files converted to HTML and recent fixes to the book.  This is the repo to work from, the "archive" is just for reference and to pull over fonts, CSS, etc.  At one point I was considering using [Atlas](https://atlas.oreilly.com/) to generate the book so there are likely files in here for "default Atlas" themes etc.  These too can be ignored.
+[This very repo](https://github.com/shiffman/The-Nature-of-Code/) has the files converted to HTML and recent fixes to the book.  This is the repo to work from, the "archive" is just for reference and to pull over fonts, CSS, etc.  At one point I was considering using [Atlas](https://atlas.oreilly.com/) to generate the book so there are likely files in here for "default Atlas" themes etc.  These too can be ignored.
 
 ## Goal
 
