@@ -4,22 +4,18 @@ The book was written in ASCIIDOC format.  [All of the files are housed in this r
 
 ## Current state
 
-[This very repo](https://github.com/shiffman/The-Nature-of-Code/) has the files converted to HTML and recent fixes to the book.  This is the repo to work from, the "archive" is just for reference and to pull over fonts, CSS, etc.  At one point I was considering using [Atlas](https://atlas.oreilly.com/) to generate the book so there are likely files in here for "default Atlas" themes etc.  These too can be ignored.
+[This very repo](https://github.com/shiffman/The-Nature-of-Code/) has the files converted to HTML and recent fixes to the book.  This is the repo to work from, the "archive" is just for reference and to pull over fonts, CSS, etc.  The repo has also been reconfigured to work with [Magic Book 2](https://github.com/magicbookproject/magicbook).
 
 ## Goal
 
-The main goal of the project is to get the new repo rendering both a PDF version of the book and an HTML version.  (I would like to do Kindle too but that can come later.)  When all is said and done the results should look like:
+The references for what things should look like when all is said and done are here:
    * PDF: [noc.1.0_12.6.12.pdf](https://www.dropbox.com/s/s30pqmpii8yqph0/noc.1.0_12.6.12.pdf?dl=0)
    * HTML: [The "book" directory of the natureofcode.com repo](https://github.com/shiffman/natureofcode.com/tree/gh-pages/book) shows the desired HTML output.
 
-## Workflow
-The way I see the job is as follows:
+## To do
+The missing pieces I see are:
 
-1. Go through all the repos and sort out what is what and get organized.
-2. Get a workflow where [gulp-htmlbook](https://github.com/oreillymedia/gulp-htmlbook) renders 1 and 2 above (single PDF with [princeXML](http://www.princexml.com/) + multiple HTML files for [natureofcode.com/book](http://natureofcode.com/book/))
-3. Re-integrate CSS themes.
+1. Refactor and redo CSS to work with new magic book rendering process.
+2. Get math formula rendering working.
+3. Get static PNGs for PDF and JS/Canvas for HTML working.
 4. Deal with code comment formatting and placement.  (This was done before with [Rocco](https://github.com/rtomayko/rocco), likely need a new solution.)
-5. Deal with math formulas (this is minor)
-6. Deal with getting HTML to show canvas with p5.js rather than image
-
-There may be other, more preferable tools / methodology, I'm open to anything.
