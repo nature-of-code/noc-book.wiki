@@ -7,7 +7,7 @@
 npm install magicbook -g
 ```
 * Clone (or download) this very repo.
-* In terminal, navigate to this repo.
+* In terminal, navigate to the directory where you cloned this repo.
 * Enter these commands:
 ```
 npm install
