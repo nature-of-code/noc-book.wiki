@@ -79,11 +79,7 @@ if (mouseX > 10 && mouseX < 20 && mouseY > 10 && mouseY < 20 && !started) {
 PVector v = a + b;
 ```
 
-
-
-
-
-
+There is more information here: https://github.com/magicbookproject/magicbook-codesplit
 
 # Progress
 * [x] intro
