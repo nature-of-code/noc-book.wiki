@@ -1,7 +1,6 @@
 # Steps to build Nature of Code
 
 * Install [node.js](https://nodejs.org/en/).
-* Install [PrinceXML](http://www.princexml.com/).
 * At a terminal prompt ([more info here](https://github.com/magicbookproject/magicbook/)):
 ```
 npm install magicbook -g
